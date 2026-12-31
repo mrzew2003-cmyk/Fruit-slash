@@ -20,7 +20,7 @@
 
   var ArcadeSDK = {
     version: "4.0.0",
-    gameId: "",
+    gameId: "34",
     currentScore: 0,
     initialized: false,
     debug: false,
