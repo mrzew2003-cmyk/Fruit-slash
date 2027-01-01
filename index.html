@@ -169,7 +169,7 @@ function start() {
   left = ROUND; spawnIn = 0; countdown = 3;
   $('score').textContent = 0; $('time').textContent = ROUND; $('time').className = 'num';
   $('toast').textContent = '';
-  show('count'); arcade('updateScore', 0); tone(440);
+  show('count'); tone(440);
 }
 let resumeTo = 'play';
 function pause() {
@@ -285,7 +285,7 @@ function cut(o, angle) {
     splash(o, o.f[1], 16); tone(520 + Math.min(combo, 10) * 55); buzz(10);
     if (combo >= 3) toast(combo + '× combo +' + pts);
   }
-  $('score').textContent = score; arcade('updateScore', score);
+  $('score').textContent = score;
 }
 function splash(o, color, n) {
   for (let i = 0; i < n; i++) { const a = rand(0, 7), v = rand(60, 360); drops.push({ x: o.x, y: o.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: rand(.3, .8), r: rand(2, 6), color }); }
